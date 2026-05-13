@@ -1,0 +1,17 @@
+{
+  "name": "paqueteria-express",
+  "version": "1.0.0",
+  "description": "Sistema de control de paqueteria - Paqueteria Express",
+  "scripts": {
+    "build": "cd backend && npm install && cd ../frontend && npm install && npm run build",
+    "start": "node backend/src/index.js",
+    "backend": "node backend/src/index.js",
+    "frontend": "cd frontend && npx vite --host",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["paqueteria", "logistics", "package-tracking"],
+  "license": "ISC"
+}
